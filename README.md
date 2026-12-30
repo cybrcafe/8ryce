@@ -1,8 +1,8 @@
-# 8ryce
+# 8ryce - the unofficial Bryce 8 update
 
-**Early alpha | v0.14 | Windows x64 | Unofficial Bryce 7.1 preservation mod**
+**Early alpha | Public source v0.14 | Development build v0.15 | Windows x64**
 
-8ryce is an independently implemented compatibility and modernization project for DAZ 3D Bryce 7.1 Pro. The goal is to preserve Bryce's original workflow, scene behavior and appearance as faithfully as possible while supporting native 64-bit execution, multicore CPU rendering and GPU-accelerated rendering.
+8ryce is the unofficial Bryce 8 preservation update: an independently implemented compatibility and modernization project for DAZ 3D Bryce 7.1 Pro. The goal is to preserve Bryce's original workflow, scene behavior and appearance as faithfully as possible while supporting native 64-bit execution, multicore CPU rendering and GPU-accelerated rendering.
 
 This is **not** an official Bryce release, a complete replacement, a port of DAZ's original source code, or a distribution of Bryce. The project is in early alpha; the editor and rendering still have substantial compatibility gaps. New creative features belong in the separate MarchField project, not 8ryce.
 
@@ -10,10 +10,37 @@ This is **not** an official Bryce release, a complete replacement, a port of DAZ
 
 - You must own a legitimate copy of Bryce 7.1 Pro, including your own installation media/files and valid serial number (CD key). Install and register it normally using DAZ's own process.
 - 8ryce reads the original UI artwork, presets and other data locally from your own installation; it does not supply these files or activate Bryce. Do not upload or share your installation, serial number, presets, or other proprietary assets here.
-- This repository contains only 8ryce's independently implemented source and documentation. It does not contain original Bryce executables, DLLs, artwork, presets, example scenes with proprietary data, decompiler dumps, license keys, or prebuilt binaries.
+- This repository contains only 8ryce's independently implemented source and documentation, including screenshots of the development build. It does not distribute original Bryce executables, DLLs, standalone artwork, presets, example scenes with proprietary data, decompiler dumps, license keys, or prebuilt binaries. The screenshots show artwork loaded at runtime from a licensed local installation; they are documentation, not redistributable runtime assets.
 - Bryce and related product names belong to their respective owners. 8ryce is an independent, unofficial project and is not affiliated with or endorsed by DAZ 3D.
 
-## Progress
+## Development progress map
+
+**Development build v0.15 (December 30, 2026)** — the public source snapshot is still v0.14. The color-coded map below is a curated, unweighted checklist, not an exhaustive count of original Bryce functions.
+
+![8ryce v0.15 progress map: 81 working-core items, 31 partial, 23 outstanding, 9 unverified](docs/media/8ryce-v0.15-progress-grid.png)
+
+[Machine-readable checklist (JSON)](docs/8ryce-v0.15-checklist.json)
+
+The v0.15 development build added GPU alpha masks/transparency, picture-driven bump, specularity and reflection maps, colored specular/transmission channels and masked shadows. Materials Lab editing and undo were verified. Exact brightness and complex blending are still incomplete. GPU soft shadows and ambient occlusion are next.
+
+## Development screenshots
+
+These are genuine captures and renders from 8ryce **v0.15**, not mockups or screenshots of stock Bryce. The RTX 3070 Ti rendered the landscape previews through OpenCL. They demonstrate working features, not final visual parity.
+
+**Native editor - terrain wireframe and original-style interface**
+
+![8ryce editor showing an eroded terrain and sphere in wireframe](docs/media/editor-v015.jpg)
+
+| GPU terrain and water | GPU terrain and optics |
+| --- | --- |
+| ![8ryce Glasswater GPU preview](docs/media/water-v015.jpg) | ![8ryce Eroded Ridge GPU preview](docs/media/terrain-v015.jpg) |
+| Procedural terrain, reflective water and glass | 512 x 512 heightfield and optical sphere |
+| ![8ryce Dawn GPU preview](docs/media/sky-v015.jpg) | ![8ryce Filigree GPU render](docs/media/filigree-v015.jpg) |
+| Two-layer sky and atmospheric materials | v0.15 bitmap alpha, material channels and masked shadow |
+
+The UI shown here is still in active reconstruction; not every visible control is functional. The original artwork is supplied by the user's own installed Bryce.
+
+## Public source v0.14 capability summary
 
 | Area | Current alpha status |
 | --- | --- |
