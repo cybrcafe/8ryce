@@ -4,7 +4,7 @@
 
 8ryce is the unofficial Bryce 8 preservation update: an independently implemented compatibility and modernization project for DAZ 3D Bryce 7.1 Pro. The goal is to preserve Bryce's original workflow, scene behavior and appearance as faithfully as possible while supporting native 64-bit execution, multicore CPU rendering and GPU-accelerated rendering.
 
-This is **not** an official Bryce release, a complete replacement, a port of DAZ's original source code, or a distribution of Bryce. The project is in early alpha; the editor and rendering still have substantial compatibility gaps. New creative features belong in the separate MarchField project, not 8ryce.
+This is **not** an official Bryce release, a complete replacement, a port of DAZ's original source code, or a distribution of Bryce. The project is in early alpha; the editor and rendering still have substantial compatibility gaps. 
 
 ## Bring your own licensed Bryce copy
 
