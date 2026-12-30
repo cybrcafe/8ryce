@@ -1,0 +1,27 @@
+# Keep licensed runtime and scene fixtures local only
+/app-private/
+/Data/
+/Presets/
+/examples/
+/comparison/
+*.br7
+*.br5
+*.br6
+*.brt
+*.mat
+*.dat
+*.dll
+*.exe
+*.lib
+*.obj
+*.pdb
+*.res
+/src/build/
+/lib/
+*.zip
+*.7z
+*.log
+*.env
+*.key
+*.pem
+
