@@ -1,6 +1,6 @@
 # 8ryce
 
-**Early alpha � v0.14 � Windows x64 � Unofficial Bryce 7.1 preservation mod**
+**Early alpha | v0.14 | Windows x64 | Unofficial Bryce 7.1 preservation mod**
 
 8ryce is an independently implemented compatibility and modernization project for DAZ 3D Bryce 7.1 Pro. The goal is to preserve Bryce's original workflow, scene behavior and appearance as faithfully as possible while supporting native 64-bit execution, multicore CPU rendering and GPU-accelerated rendering.
 
