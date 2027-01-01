@@ -1,6 +1,6 @@
 # 8ryce - the unofficial Bryce 8 update
 
-**Early alpha | Public source v0.14 | Verified development checkpoint v0.76 | Windows x64**
+**Early alpha | Public source v0.14 | Verified development checkpoint v0.92 | Windows x64**
 
 8ryce is the unofficial Bryce 8 preservation update: an independently implemented compatibility and modernization project for DAZ 3D Bryce 7.1 Pro. The goal is to preserve Bryce's original workflow, scene behavior and appearance as faithfully as possible while supporting native 64-bit execution, multicore CPU rendering and GPU-accelerated rendering.
 
@@ -15,11 +15,11 @@ This is **not** an official Bryce release, a complete replacement, a port of DAZ
 
 ## Development progress map
 
-**December 31, 2026 — v0.76 development checkpoint.** The public source snapshot remains v0.14. Later development builds are not available for download yet.
+**December 31, 2026 — v0.92 development checkpoint.** The public source snapshot remains v0.14. Later development builds are not available for download yet.
 
-![8ryce v0.76 progress map: 94 working-core, 25 partial, 16 outstanding, 9 unverified](docs/media/8ryce-v0.76-progress-grid.svg)
+![8ryce v0.92 progress map: 98 working-core, 22 partial, 15 outstanding, 9 unverified](docs/media/8ryce-v0.92-progress-grid.svg)
 
-[Machine-readable checklist](docs/8ryce-v0.76-checklist.json) · [Previous v0.15 matrix](docs/media/8ryce-v0.15-progress-grid.png)
+[Machine-readable checklist](docs/8ryce-v0.92-checklist.json) · [Previous v0.76 matrix](docs/media/8ryce-v0.76-progress-grid.svg) · [v0.15 matrix](docs/media/8ryce-v0.15-progress-grid.png)
 
 The 144 tiles are the same curated, unweighted checklist as v0.15. **Working core** means tested on representative cases, not complete original-Bryce parity. Partial items have limitations; outstanding and unverified items have not been demonstrated in the reviewed checkpoints. Counts are not a percentage of the original program.
 
@@ -32,11 +32,15 @@ The 144 tiles are the same curated, unweighted checklist as v0.15. **Working cor
 | Terrain and optics (v0.35–0.41) | Procedural terrain textures and bump, glass/water paths, secondary daylight and improved nested Boolean difference and metallic reflections. |
 | Native editor and labs (v0.32–0.70) | Nested selection and transforms, multi-selection editing, group materials, scene timing, placement and alignment, terrain brushes and heightfield pictures, live Sky & Fog controls, Solo Mode, marquee and family selection, object locking, shared pivots and clipboard operations. |
 | Native object animation (v0.74–0.76) | Separate moving objects render on the RTX 3070 Ti; key navigation, insertion/removal, undo/redo and separate position-channel preservation tested against Bryce 7.1. Original Bryce reopens the modified BR7 files. |
-| Active work (post-v0.76) | Uniform scale keys, original palette Resize/Reposition and Auto-Key have passed initial BR7/editor comparisons. Full rendered validation and broader animation-channel support remain in progress. |
+| Native transforms and animation (v0.77–0.85) | Uniform and independent-axis scaling, native rotation keys, Auto-Key for eligible objects, numeric transform editing, 14 resize handles, and independently keyed newly created primitives. Controlled animation records survived original Bryce round trips. |
+| Cross-scene clipboard (v0.86–0.88) | Static primitive, terrain, group, picture-mapped mesh and light-rig transfer. Original Bryce preserved representative terrain samples, image/UV data and radial-light gradient/control data. More complex dependencies and animated objects remain limited. |
+| Camera editing and memory (v0.89–0.92) | Seven static camera memory slots, correct active view on reopen, static Camera & 2D Projection dialog with numeric position, rotation and field-of-view edits. Original Bryce preserved all 16 camera records in the controlled v0.92 reopen/resave fixture. |
+
+**v0.92 validation:** 40 reconstructed-renderer regression images matched the previous baseline byte-for-byte, 1,536 viewport checks and 61 earlier scene-save tests passed. These regressions are not claims that the original Bryce renderer is pixel-identical. A native Bryce reopen/resave separately preserved the 16 camera records.
 
 ### Remaining work
 
-Original UI and workflow fidelity, Tree Lab, metaballs and the Picture Editor, complex scene/texture compatibility, camera/light/material animation, full animation render workflow, exact optics and atmospheric fidelity, large-scene memory validation and hardware coverage. Development prioritizes the largest parity gaps first, then progressively narrows mismatches. Version numbers are engineering checkpoints, not completion percentages.
+Original UI and workflow fidelity (including camera pivot, origin, pan and scale), Tree Lab, metaballs, remaining Picture Editor functionality, complex scene/texture compatibility, camera/light/material animation, full animation render workflow, exact optics and atmospheric fidelity, large-scene memory validation and hardware coverage. Development prioritizes the largest parity gaps first, then progressively narrows mismatches. Version numbers are engineering checkpoints, not completion percentages.
 
 ## Development screenshots
 
@@ -83,7 +87,7 @@ The table above describes the older public source, not the current private devel
 4. Refine existing original material, lighting, terrain, optics and atmospheric behavior against reference renders.
 5. Validate memory scalability, multicore and GPU performance, stability and broad compatibility.
 
-1.0 means verified original Bryce workflows, scene compatibility and rendering fidelity with 64-bit execution, multicore CPU and GPU acceleration. New creative features beyond that preservation scope are not the goal of 8ryce.
+1.0 means verified original Bryce workflows, scene compatibility and rendering fidelity with 64-bit execution, multicore CPU and GPU acceleration. Only small quality-of-life improvements for UI scaling and CPU/GPU configuration are planned. New creative features beyond that preservation scope are not the goal of 8ryce. Native Linux and macOS ports are longer-term goals after Windows fidelity, not available builds. All platforms will require the user's own legitimately licensed Bryce installation and content.
 
 ## Build and run
 
