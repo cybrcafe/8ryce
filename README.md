@@ -1,6 +1,6 @@
 # 8ryce - the unofficial Bryce 8 update
 
-**Early alpha | Public source v0.14 | Development build v0.15 | Windows x64**
+**Early alpha | Public source v0.14 | Verified development checkpoint v0.76 | Windows x64**
 
 8ryce is the unofficial Bryce 8 preservation update: an independently implemented compatibility and modernization project for DAZ 3D Bryce 7.1 Pro. The goal is to preserve Bryce's original workflow, scene behavior and appearance as faithfully as possible while supporting native 64-bit execution, multicore CPU rendering and GPU-accelerated rendering.
 
@@ -15,13 +15,28 @@ This is **not** an official Bryce release, a complete replacement, a port of DAZ
 
 ## Development progress map
 
-**Development build v0.15 (December 30, 2026)** — the public source snapshot is still v0.14. The color-coded map below is a curated, unweighted checklist, not an exhaustive count of original Bryce functions.
+**December 31, 2026 — v0.76 development checkpoint.** The public source snapshot remains v0.14. Later development builds are not available for download yet.
 
-![8ryce v0.15 progress map: 81 working-core items, 31 partial, 23 outstanding, 9 unverified](docs/media/8ryce-v0.15-progress-grid.png)
+![8ryce v0.76 progress map: 94 working-core, 25 partial, 16 outstanding, 9 unverified](docs/media/8ryce-v0.76-progress-grid.svg)
 
-[Machine-readable checklist (JSON)](docs/8ryce-v0.15-checklist.json)
+[Machine-readable checklist](docs/8ryce-v0.76-checklist.json) · [Previous v0.15 matrix](docs/media/8ryce-v0.15-progress-grid.png)
 
-The v0.15 development build added GPU alpha masks/transparency, picture-driven bump, specularity and reflection maps, colored specular/transmission channels and masked shadows. Materials Lab editing and undo were verified. Exact brightness and complex blending are still incomplete. GPU soft shadows and ambient occlusion are next.
+The 144 tiles are the same curated, unweighted checklist as v0.15. **Working core** means tested on representative cases, not complete original-Bryce parity. Partial items have limitations; outstanding and unverified items have not been demonstrated in the reviewed checkpoints. Counts are not a percentage of the original program.
+
+### Recent development milestones
+
+| Area | Verified progress in private development |
+| --- | --- |
+| Lighting and GPU rendering (v0.16–0.19) | GPU soft shadows, ambient occlusion, multi-bounce True Ambience, HDRI / image-based illumination and BR7 HDRI round trips. |
+| Atmosphere and DTE (v0.19–0.31) | GPU smoke, volumetric density, cloud slabs and procedural density links; improved cloud and smoke agreement with original Bryce. |
+| Terrain and optics (v0.35–0.41) | Procedural terrain textures and bump, glass/water paths, secondary daylight and improved nested Boolean difference and metallic reflections. |
+| Native editor and labs (v0.32–0.70) | Nested selection and transforms, multi-selection editing, group materials, scene timing, placement and alignment, terrain brushes and heightfield pictures, live Sky & Fog controls, Solo Mode, marquee and family selection, object locking, shared pivots and clipboard operations. |
+| Native object animation (v0.74–0.76) | Separate moving objects render on the RTX 3070 Ti; key navigation, insertion/removal, undo/redo and separate position-channel preservation tested against Bryce 7.1. Original Bryce reopens the modified BR7 files. |
+| Active work (post-v0.76) | Uniform scale keys, original palette Resize/Reposition and Auto-Key have passed initial BR7/editor comparisons. Full rendered validation and broader animation-channel support remain in progress. |
+
+### Remaining work
+
+Original UI and workflow fidelity, Tree Lab, metaballs and the Picture Editor, complex scene/texture compatibility, camera/light/material animation, full animation render workflow, exact optics and atmospheric fidelity, large-scene memory validation and hardware coverage. Development prioritizes the largest parity gaps first, then progressively narrows mismatches. Version numbers are engineering checkpoints, not completion percentages.
 
 ## Development screenshots
 
@@ -58,16 +73,17 @@ The UI shown here is still in active reconstruction; not every visible control i
 | Animation | Cloud preview clocks and export only; original object/camera keyframe workflows largely outstanding. |
 | Rendering fidelity | Independent shading approximations. Not yet a pixel-accurate Bryce renderer. |
 
-Engineering estimates from the v0.14 development review: **25-35% overall**, x64 architecture 85-90%, GPU feature coverage 55-65%, original editor functionality 35-45%. These are rough estimates, not measured completion percentages. In one verified v0.14 scene, the RTX 3070 Ti rendered 9,728 triangles (4,352 UV-mapped), using two bitmap textures. Visual texture placement compared closely; lighting, shadows and sky do not yet match.
+The table above describes the older public source, not the current private development build. In one verified v0.14 scene, the RTX 3070 Ti rendered 9,728 triangles (4,352 UV-mapped), using two bitmap textures. Visual texture placement compared closely; lighting, shadows and sky do not yet match.
 
 ## Roadmap to 1:1 parity
 
-1. Remaining existing Bryce material channels and texture editors.
-2. Original advanced lighting, soft shadows, image-based lighting and True Ambience.
-3. BR7 compatibility with increasingly complex original projects.
-4. Timeline, keyframes, camera paths and GPU scene animation.
-5. Faithful controls, viewport interactions, modeling tools, trees, metaballs and labs.
-6. Original rendering fidelity, memory scalability, performance and compatibility validation.
+1. Complete the remaining native animation workflows, including original timeline, keyframes and camera paths.
+2. Close the largest gaps in original controls, viewport interaction, modeling tools and labs.
+3. Expand BR7 compatibility using increasingly complex original projects.
+4. Refine existing original material, lighting, terrain, optics and atmospheric behavior against reference renders.
+5. Validate memory scalability, multicore and GPU performance, stability and broad compatibility.
+
+1.0 means verified original Bryce workflows, scene compatibility and rendering fidelity with 64-bit execution, multicore CPU and GPU acceleration. New creative features beyond that preservation scope are not the goal of 8ryce.
 
 ## Build and run
 
