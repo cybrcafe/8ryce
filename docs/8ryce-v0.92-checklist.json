@@ -1,0 +1,766 @@
+{
+  "version": "0.92",
+  "note": "Same 144 curated unweighted checklist items as v0.15. Working core indicates representative cases implemented and tested, not exact Bryce parity. Partial means limited coverage. Outstanding/Unverified indicate not demonstrated in reviewed checkpoints. This is a documentation snapshot of verified and archived v0.92, not a new release or exhaustive software audit.",
+  "capabilities": [
+    {
+      "group": "64-bit / architecture",
+      "capability": "x64 executable",
+      "status": "Working core"
+    },
+    {
+      "group": "64-bit / architecture",
+      "capability": "Independent core build",
+      "status": "Working core"
+    },
+    {
+      "group": "64-bit / architecture",
+      "capability": "Native resource reader",
+      "status": "Working core"
+    },
+    {
+      "group": "64-bit / architecture",
+      "capability": "Larger address space",
+      "status": "Working core"
+    },
+    {
+      "group": "64-bit / architecture",
+      "capability": "Actual >4 GiB use",
+      "status": "Unverified"
+    },
+    {
+      "group": "64-bit / architecture",
+      "capability": "Huge scene loads",
+      "status": "Unverified"
+    },
+    {
+      "group": "64-bit / architecture",
+      "capability": "Large BR7 files",
+      "status": "Unverified"
+    },
+    {
+      "group": "64-bit / architecture",
+      "capability": "Large-scene stability",
+      "status": "Unverified"
+    },
+    {
+      "group": "64-bit / architecture",
+      "capability": "Multicore rendering",
+      "status": "Working core"
+    },
+    {
+      "group": "64-bit / architecture",
+      "capability": "Multicore terrain",
+      "status": "Working core"
+    },
+    {
+      "group": "64-bit / architecture",
+      "capability": "Memory profiling",
+      "status": "Unverified"
+    },
+    {
+      "group": "64-bit / architecture",
+      "capability": "Long-run soak test",
+      "status": "Unverified"
+    },
+    {
+      "group": "Editor / interaction",
+      "capability": "Create shelf",
+      "status": "Working core"
+    },
+    {
+      "group": "Editor / interaction",
+      "capability": "Edit shelf",
+      "status": "Partial",
+      "evidence": "Through v0.92: native selection, nested transforms, clipboard, resize, numeric movement and editing verified; some original controls remain incomplete."
+    },
+    {
+      "group": "Editor / interaction",
+      "capability": "Sky & Fog shelf",
+      "status": "Working core",
+      "evidence": "Live controls, preview, undo and BR7 persistence tested in v0.49; not a claim of all original controls."
+    },
+    {
+      "group": "Editor / interaction",
+      "capability": "Control shelf",
+      "status": "Partial",
+      "evidence": "Camera memory dots, opening-view flags and static Camera & 2D Projection controls tested through v0.92. Pivot modes, origin, pan and scale remain incomplete."
+    },
+    {
+      "group": "Editor / interaction",
+      "capability": "Object select",
+      "status": "Working core",
+      "evidence": "Nested selection, object list, Solo Mode, marquee and family selection verified through v0.65."
+    },
+    {
+      "group": "Editor / interaction",
+      "capability": "Move / scale / rotate",
+      "status": "Working core",
+      "evidence": "v0.76–0.85: native world movement, position, rotation, axis scale, one-sided and corner-grip resizing; controlled BR7 checks passed."
+    },
+    {
+      "group": "Editor / interaction",
+      "capability": "Attributes",
+      "status": "Working core"
+    },
+    {
+      "group": "Editor / interaction",
+      "capability": "Duplicate / delete",
+      "status": "Working core"
+    },
+    {
+      "group": "Editor / interaction",
+      "capability": "Undo / redo",
+      "status": "Working core"
+    },
+    {
+      "group": "Editor / interaction",
+      "capability": "Orbit / pan / fit",
+      "status": "Working core"
+    },
+    {
+      "group": "Editor / interaction",
+      "capability": "Camera / director",
+      "status": "Working core",
+      "evidence": "Static Camera, Director and Top view recall; native 7-slot memories and active view persistence; v0.92 numeric camera position, rotation and FOV verified. Animated cameras and pivot/pan/scale remain incomplete."
+    },
+    {
+      "group": "Editor / interaction",
+      "capability": "Original navigation feel",
+      "status": "Partial",
+      "evidence": "Native shortcuts, saved-view switching and numeric camera editing improved through v0.92; exact drag behavior and pivot modes require validation."
+    },
+    {
+      "group": "Modeling / primitives",
+      "capability": "Ground / sphere",
+      "status": "Working core"
+    },
+    {
+      "group": "Modeling / primitives",
+      "capability": "Cube / cylinder",
+      "status": "Working core"
+    },
+    {
+      "group": "Modeling / primitives",
+      "capability": "Cone / pyramid",
+      "status": "Working core"
+    },
+    {
+      "group": "Modeling / primitives",
+      "capability": "Torus / 2D faces",
+      "status": "Working core"
+    },
+    {
+      "group": "Modeling / primitives",
+      "capability": "OBJ / MTL import",
+      "status": "Working core"
+    },
+    {
+      "group": "Modeling / primitives",
+      "capability": "Groups / nesting",
+      "status": "Working core"
+    },
+    {
+      "group": "Modeling / primitives",
+      "capability": "Positive / negative",
+      "status": "Working core",
+      "evidence": "Nested Boolean difference reference error reduced from 34.21 to 1.97 in v0.40; broader Boolean fidelity still open."
+    },
+    {
+      "group": "Modeling / primitives",
+      "capability": "Union / intersect",
+      "status": "Partial",
+      "evidence": "Basic CSG works; complex original CSG behavior is not fully verified."
+    },
+    {
+      "group": "Modeling / primitives",
+      "capability": "Tree Lab",
+      "status": "Outstanding"
+    },
+    {
+      "group": "Modeling / primitives",
+      "capability": "Metaballs",
+      "status": "Outstanding"
+    },
+    {
+      "group": "Modeling / primitives",
+      "capability": "Vertex editing",
+      "status": "Outstanding"
+    },
+    {
+      "group": "Modeling / primitives",
+      "capability": "Object linking",
+      "status": "Outstanding"
+    },
+    {
+      "group": "Terrain Editor",
+      "capability": "16-bit heightfield",
+      "status": "Working core"
+    },
+    {
+      "group": "Terrain Editor",
+      "capability": "Raise / lower",
+      "status": "Working core"
+    },
+    {
+      "group": "Terrain Editor",
+      "capability": "Brush size",
+      "status": "Working core"
+    },
+    {
+      "group": "Terrain Editor",
+      "capability": "Fractal generation",
+      "status": "Working core"
+    },
+    {
+      "group": "Terrain Editor",
+      "capability": "Eroded terrain",
+      "status": "Working core"
+    },
+    {
+      "group": "Terrain Editor",
+      "capability": "Picture height import",
+      "status": "Working core"
+    },
+    {
+      "group": "Terrain Editor",
+      "capability": "Terrain undo",
+      "status": "Working core"
+    },
+    {
+      "group": "Terrain Editor",
+      "capability": "Full-grid GPU hit",
+      "status": "Working core"
+    },
+    {
+      "group": "Terrain Editor",
+      "capability": "Terrain shadows",
+      "status": "Working core"
+    },
+    {
+      "group": "Terrain Editor",
+      "capability": "Terrain in reflections",
+      "status": "Working core"
+    },
+    {
+      "group": "Terrain Editor",
+      "capability": "Slope / height masks",
+      "status": "Partial"
+    },
+    {
+      "group": "Terrain Editor",
+      "capability": "Exact terrain math",
+      "status": "Partial"
+    },
+    {
+      "group": "Rendering / GPU",
+      "capability": "OpenCL dispatch",
+      "status": "Working core"
+    },
+    {
+      "group": "Rendering / GPU",
+      "capability": "CPU fallback",
+      "status": "Working core"
+    },
+    {
+      "group": "Rendering / GPU",
+      "capability": "Device diagnostics",
+      "status": "Working core"
+    },
+    {
+      "group": "Rendering / GPU",
+      "capability": "Primary rays",
+      "status": "Working core"
+    },
+    {
+      "group": "Rendering / GPU",
+      "capability": "Shadow rays",
+      "status": "Working core"
+    },
+    {
+      "group": "Rendering / GPU",
+      "capability": "GPU optical rays",
+      "status": "Working core"
+    },
+    {
+      "group": "Rendering / GPU",
+      "capability": "Triangle tracing",
+      "status": "Working core"
+    },
+    {
+      "group": "Rendering / GPU",
+      "capability": "PNG render output",
+      "status": "Working core"
+    },
+    {
+      "group": "Rendering / GPU",
+      "capability": "Render strips",
+      "status": "Working core"
+    },
+    {
+      "group": "Rendering / GPU",
+      "capability": "Adaptive sampling",
+      "status": "Unverified"
+    },
+    {
+      "group": "Rendering / GPU",
+      "capability": "Other GPU vendors",
+      "status": "Unverified"
+    },
+    {
+      "group": "Rendering / GPU",
+      "capability": "Full original renderer",
+      "status": "Outstanding"
+    },
+    {
+      "group": "Lighting",
+      "capability": "Sunlight",
+      "status": "Working core"
+    },
+    {
+      "group": "Lighting",
+      "capability": "Radial lights",
+      "status": "Working core"
+    },
+    {
+      "group": "Lighting",
+      "capability": "Round / square spot",
+      "status": "Working core"
+    },
+    {
+      "group": "Lighting",
+      "capability": "Parallel lights",
+      "status": "Working core"
+    },
+    {
+      "group": "Lighting",
+      "capability": "Light Lab basics",
+      "status": "Working core"
+    },
+    {
+      "group": "Lighting",
+      "capability": "RGB / HSV color",
+      "status": "Working core"
+    },
+    {
+      "group": "Lighting",
+      "capability": "Light falloff",
+      "status": "Working core",
+      "evidence": "v0.88 static radial light controls and linked gradient/materials preserved on original Bryce reopen/resave. Wider light behavior remains unverified."
+    },
+    {
+      "group": "Lighting",
+      "capability": "Soft shadows",
+      "status": "Working core",
+      "evidence": "GPU soft shadow tests passed in v0.16."
+    },
+    {
+      "group": "Lighting",
+      "capability": "Ambient occlusion",
+      "status": "Working core",
+      "evidence": "GPU AO tests passed in v0.16."
+    },
+    {
+      "group": "Lighting",
+      "capability": "Image-based light",
+      "status": "Working core",
+      "evidence": "HDRI / IBL GPU and native BR7 round trips exercised in v0.18–0.19."
+    },
+    {
+      "group": "Lighting",
+      "capability": "True Ambience / GI",
+      "status": "Working core",
+      "evidence": "Multi-bounce GPU color bleeding exercised at 64 rays in v0.17."
+    },
+    {
+      "group": "Lighting",
+      "capability": "Light clusters / gels",
+      "status": "Outstanding"
+    },
+    {
+      "group": "Materials / DTE",
+      "capability": "Materials Lab",
+      "status": "Working core",
+      "evidence": "Group/multi-selection and source-material copy/apply workflows tested in v0.43 and v0.50."
+    },
+    {
+      "group": "Materials / DTE",
+      "capability": "Preset assignment",
+      "status": "Working core"
+    },
+    {
+      "group": "Materials / DTE",
+      "capability": "Material undo",
+      "status": "Working core"
+    },
+    {
+      "group": "Materials / DTE",
+      "capability": "Diffuse controls",
+      "status": "Working core"
+    },
+    {
+      "group": "Materials / DTE",
+      "capability": "Reflection / refraction",
+      "status": "Working core"
+    },
+    {
+      "group": "Materials / DTE",
+      "capability": "Procedural pigments",
+      "status": "Partial",
+      "evidence": "Several additional patterns and terrain pigment channels validated through v0.38; exact DTE library not yet proven."
+    },
+    {
+      "group": "Materials / DTE",
+      "capability": "DTE preview / editing",
+      "status": "Partial"
+    },
+    {
+      "group": "Materials / DTE",
+      "capability": "Texture octave/noise",
+      "status": "Partial"
+    },
+    {
+      "group": "Materials / DTE",
+      "capability": "Texture mixing",
+      "status": "Partial"
+    },
+    {
+      "group": "Materials / DTE",
+      "capability": "Density texture link",
+      "status": "Working core",
+      "evidence": "Native BR7 smoke, DTE density links, cloud slabs and image-light scattering exercised through v0.21."
+    },
+    {
+      "group": "Materials / DTE",
+      "capability": "Specular / transparent color",
+      "status": "Working core"
+    },
+    {
+      "group": "Materials / DTE",
+      "capability": "Exact texture parity",
+      "status": "Outstanding"
+    },
+    {
+      "group": "Bitmap / texture channels",
+      "capability": "RGB picture import",
+      "status": "Working core"
+    },
+    {
+      "group": "Bitmap / texture channels",
+      "capability": "Mesh UV interpolation",
+      "status": "Working core"
+    },
+    {
+      "group": "Bitmap / texture channels",
+      "capability": "UV seams",
+      "status": "Working core"
+    },
+    {
+      "group": "Bitmap / texture channels",
+      "capability": "Diffuse RGB maps",
+      "status": "Working core"
+    },
+    {
+      "group": "Bitmap / texture channels",
+      "capability": "Point / bilinear filter",
+      "status": "Working core"
+    },
+    {
+      "group": "Bitmap / texture channels",
+      "capability": "Picture replace / undo",
+      "status": "Working core"
+    },
+    {
+      "group": "Bitmap / texture channels",
+      "capability": "Bitmap alpha masks",
+      "status": "Working core"
+    },
+    {
+      "group": "Bitmap / texture channels",
+      "capability": "Bitmap bump maps",
+      "status": "Working core"
+    },
+    {
+      "group": "Bitmap / texture channels",
+      "capability": "Specularity maps",
+      "status": "Working core"
+    },
+    {
+      "group": "Bitmap / texture channels",
+      "capability": "Reflection maps",
+      "status": "Working core"
+    },
+    {
+      "group": "Bitmap / texture channels",
+      "capability": "Masked shadows",
+      "status": "Working core"
+    },
+    {
+      "group": "Bitmap / texture channels",
+      "capability": "Full Picture Editor",
+      "status": "Partial",
+      "evidence": "Shared picture edit, replacement and rename tested, undo and picture channel preservation demonstrated; full original editor workflow not proven."
+    },
+    {
+      "group": "Sky / atmosphere",
+      "capability": "Sun azimuth / altitude",
+      "status": "Working core"
+    },
+    {
+      "group": "Sky / atmosphere",
+      "capability": "Sky color / ambient",
+      "status": "Working core",
+      "evidence": "Live sky/fog edits and BR7 persistence tested in v0.49."
+    },
+    {
+      "group": "Sky / atmosphere",
+      "capability": "Fog / haze controls",
+      "status": "Working core",
+      "evidence": "Live controls, preview, undo and BR7 persistence tested in v0.49."
+    },
+    {
+      "group": "Sky / atmosphere",
+      "capability": "Stratus",
+      "status": "Working core"
+    },
+    {
+      "group": "Sky / atmosphere",
+      "capability": "Cumulus",
+      "status": "Working core"
+    },
+    {
+      "group": "Sky / atmosphere",
+      "capability": "Cloud speed / wind",
+      "status": "Partial"
+    },
+    {
+      "group": "Sky / atmosphere",
+      "capability": "Cloud turbulence",
+      "status": "Partial"
+    },
+    {
+      "group": "Sky / atmosphere",
+      "capability": "Cloud Slabs",
+      "status": "Working core",
+      "evidence": "GPU image-light scattering and procedural density tested through v0.20."
+    },
+    {
+      "group": "Sky / atmosphere",
+      "capability": "Volume primitives",
+      "status": "Working core",
+      "evidence": "GPU smoke and volumetric materials exercised through v0.21; exact visual fidelity remains incomplete."
+    },
+    {
+      "group": "Sky / atmosphere",
+      "capability": "Volume self-shadow",
+      "status": "Partial",
+      "evidence": "Multiple scattering and smoke/light calibration improved; broad exact volume parity remains open."
+    },
+    {
+      "group": "Sky / atmosphere",
+      "capability": "Moon / stars",
+      "status": "Outstanding"
+    },
+    {
+      "group": "Sky / atmosphere",
+      "capability": "Rainbow / sun rings",
+      "status": "Outstanding"
+    },
+    {
+      "group": "Optics / water",
+      "capability": "Mirror reflection",
+      "status": "Working core"
+    },
+    {
+      "group": "Optics / water",
+      "capability": "Glass refraction",
+      "status": "Working core"
+    },
+    {
+      "group": "Optics / water",
+      "capability": "Sphere transmission",
+      "status": "Working core"
+    },
+    {
+      "group": "Optics / water",
+      "capability": "Water plane",
+      "status": "Working core"
+    },
+    {
+      "group": "Optics / water",
+      "capability": "Water wave normals",
+      "status": "Working core"
+    },
+    {
+      "group": "Optics / water",
+      "capability": "Mesh reflections",
+      "status": "Working core"
+    },
+    {
+      "group": "Optics / water",
+      "capability": "Optical path recursion",
+      "status": "Partial",
+      "evidence": "Secondary reflected and refracted daylight accelerated in v0.39; nested optical edge cases remain open."
+    },
+    {
+      "group": "Optics / water",
+      "capability": "Closed-solid optics",
+      "status": "Partial"
+    },
+    {
+      "group": "Optics / water",
+      "capability": "Nested liquids",
+      "status": "Partial"
+    },
+    {
+      "group": "Optics / water",
+      "capability": "Volume absorption",
+      "status": "Partial"
+    },
+    {
+      "group": "Optics / water",
+      "capability": "Caustics",
+      "status": "Outstanding"
+    },
+    {
+      "group": "Optics / water",
+      "capability": "Optical fidelity",
+      "status": "Outstanding"
+    },
+    {
+      "group": "Animation / timeline",
+      "capability": "Cloud preview clock",
+      "status": "Working core"
+    },
+    {
+      "group": "Animation / timeline",
+      "capability": "Play / pause clouds",
+      "status": "Working core"
+    },
+    {
+      "group": "Animation / timeline",
+      "capability": "Cloud timeline scrub",
+      "status": "Working core"
+    },
+    {
+      "group": "Animation / timeline",
+      "capability": "Frame step",
+      "status": "Working core"
+    },
+    {
+      "group": "Animation / timeline",
+      "capability": "Cloud PNG sequence",
+      "status": "Working core"
+    },
+    {
+      "group": "Animation / timeline",
+      "capability": "Full timeline",
+      "status": "Partial",
+      "evidence": "Scene timing, SMPTE and Once/Repeat/Pendulum added in v0.44. Original timeline workflows remain incomplete."
+    },
+    {
+      "group": "Animation / timeline",
+      "capability": "Object keyframes",
+      "status": "Working core",
+      "evidence": "v0.71–0.85 representative independent position, rotation and scale tracks, insertion/removal, first manual key on new primitives, Auto-Key on supported tracked objects, navigation and undo. Exact specialized interpolation/animated hierarchies remain open."
+    },
+    {
+      "group": "Animation / timeline",
+      "capability": "Camera paths / keys",
+      "status": "Outstanding"
+    },
+    {
+      "group": "Animation / timeline",
+      "capability": "Light animation",
+      "status": "Outstanding"
+    },
+    {
+      "group": "Animation / timeline",
+      "capability": "Material animation",
+      "status": "Outstanding"
+    },
+    {
+      "group": "Animation / timeline",
+      "capability": "BR7 animation write",
+      "status": "Working core",
+      "evidence": "Representative native object-position, rotation and scale keys, insertion/deletion, multiple independent tracks and freshly created keyed primitives tested with Bryce 7.1 reopen/resave."
+    },
+    {
+      "group": "Animation / timeline",
+      "capability": "Complete render sequence",
+      "status": "Partial",
+      "evidence": "Moving objects rendered on RTX 3070 Ti in v0.74; full native animated render workflow not yet verified."
+    },
+    {
+      "group": "BR7 / compatibility / release",
+      "capability": "Read basic BR7",
+      "status": "Working core"
+    },
+    {
+      "group": "BR7 / compatibility / release",
+      "capability": "Save a new BR7 copy",
+      "status": "Working core"
+    },
+    {
+      "group": "BR7 / compatibility / release",
+      "capability": "Sky round trip",
+      "status": "Working core"
+    },
+    {
+      "group": "BR7 / compatibility / release",
+      "capability": "Terrain round trip",
+      "status": "Working core"
+    },
+    {
+      "group": "BR7 / compatibility / release",
+      "capability": "Camera round trip",
+      "status": "Working core",
+      "evidence": "v0.89–0.92 static stored view and active-view flags, numeric position/rotation/FOV; all 16 camera records survived native reopen/resave exactly in controlled v0.92 fixture."
+    },
+    {
+      "group": "BR7 / compatibility / release",
+      "capability": "Light round trip",
+      "status": "Working core",
+      "evidence": "Original Bryce v0.88 radial light and attached gradient/material controls preserved; broader x64 static light rig tests passed."
+    },
+    {
+      "group": "BR7 / compatibility / release",
+      "capability": "Embedded pictures",
+      "status": "Working core",
+      "evidence": "v0.87 cross-scene picture-mapped mesh transfer retained UV, material/projection and decoded picture channels in original Bryce test; complex picture dependencies remain open."
+    },
+    {
+      "group": "BR7 / compatibility / release",
+      "capability": "Complex BR7 records",
+      "status": "Partial",
+      "evidence": "Native animation, saved views, picture-mapped mesh and radial-light transfer controls reopened in Bryce. Keyed cross-scene objects and unfamiliar dependencies remain protected."
+    },
+    {
+      "group": "BR7 / compatibility / release",
+      "capability": "Original scene fidelity",
+      "status": "Partial"
+    },
+    {
+      "group": "BR7 / compatibility / release",
+      "capability": "Fresh-install template setup",
+      "status": "Unverified"
+    },
+    {
+      "group": "BR7 / compatibility / release",
+      "capability": "Public source-only build",
+      "status": "Working core"
+    },
+    {
+      "group": "BR7 / compatibility / release",
+      "capability": "Turnkey licensed mod setup",
+      "status": "Outstanding"
+    }
+  ],
+  "as_of": "2026-12-31",
+  "public_source_version": "0.14",
+  "counts": {
+    "Working core": 98,
+    "Unverified": 9,
+    "Partial": 22,
+    "Outstanding": 15
+  }
+}
